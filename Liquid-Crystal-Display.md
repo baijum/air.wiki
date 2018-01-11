@@ -5,7 +5,7 @@ LCD Device: JHD162A
 1) https://www.amazon.in/gp/product/B00XT53RI0
 2) http://silicontechnolabs.in/lcd-display/lcd16x2-yellow (Datasheet link available here)
 
-# Connection
+# Arduino Connection
 
 ```
 ~6 -> Vo
